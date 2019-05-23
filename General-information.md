@@ -1,4 +1,4 @@
 
-Used colors:
-Used font:
-Used mockup tool:
+## Used colors:
+## Used font:
+## Used mockup tool:
